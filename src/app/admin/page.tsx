@@ -1,0 +1,1 @@
+export default function Admin(){return <main className="wrap subpage"><small>PRIVATE AREA</small><h1>لوحة<br/><em>الإدارة.</em></h1><p>مساحة إدارة خاصة قيد التجهيز. لا يوجد تسجيل عام أو أدوات تعديل محتوى مفعّلة في هذه النسخة.</p><p className="notice">قبل تفعيل الإدارة، يجب ربط تسجيل دخول آمن والتحقق من صلاحيات المسؤول على الخادم.</p></main>}
